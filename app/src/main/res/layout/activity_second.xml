@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SecondActivity">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/appBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/blue_light">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:padding="24dp"
+            android:layout_height="match_parent">
+            <ImageView
+                android:focusable="true"
+                android:clickable="true"
+                android:contentDescription="@string/back_icon"
+                android:id="@+id/imgBack"
+                android:layout_width="40dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/back_arrow"
+                android:layout_height="40dp"/>
+            <TextView
+                android:id="@+id/tvAssignmentText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:layout_marginTop="16dp"
+                android:layout_marginStart="16dp"
+                android:layout_toEndOf="@id/imgBack"
+                android:text="@string/second_activity"/>
+
+        </RelativeLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/tvWelcomeText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/second_screen"
+        android:layout_margin="48dp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:textSize="24sp"
+        android:layout_below="@id/appBar"
+        />
+
+    <TextView
+        android:id="@+id/tvInstruction"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/moving_text"
+        android:gravity="center"
+        android:textSize="18sp"
+        android:layout_below="@id/tvWelcomeText"
+        />
+
+</RelativeLayout>
